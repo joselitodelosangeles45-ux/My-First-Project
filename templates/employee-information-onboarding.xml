@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office"><Title>Employee Information and Onboarding Template</Title><Subject>Reusable HR employee record and onboarding checklist</Subject><Author>HR Template</Author></DocumentProperties>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal"><Alignment ss:Vertical="Center"/><Font ss:FontName="Aptos" ss:Size="10"/><Interior/></Style>
+  <Style ss:ID="Title"><Font ss:FontName="Aptos Display" ss:Size="16" ss:Bold="1" ss:Color="#FFFFFF"/><Interior ss:Color="#17365D" ss:Pattern="Solid"/><Alignment ss:Vertical="Center"/></Style>
+  <Style ss:ID="Header"><Font ss:FontName="Aptos" ss:Size="10" ss:Bold="1" ss:Color="#FFFFFF"/><Interior ss:Color="#4472C4" ss:Pattern="Solid"/><Alignment ss:Vertical="Center" ss:WrapText="1"/><Borders><Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1" ss:Color="#FFFFFF"/></Borders></Style>
+  <Style ss:ID="Note"><Font ss:FontName="Aptos" ss:Size="10" ss:Color="#404040"/><Interior ss:Color="#D9EAF7" ss:Pattern="Solid"/><Alignment ss:Vertical="Center" ss:WrapText="1"/></Style>
+  <Style ss:ID="Date"><NumberFormat ss:Format="yyyy-mm-dd"/></Style>
+ </Styles>
+ <Worksheet ss:Name="Employees">
+  <Table ss:ExpandedColumnCount="22" ss:ExpandedRowCount="3" x:FullColumns="1" x:FullRows="1">
+   <Column ss:Width="105"/><Column ss:Width="100"/><Column ss:Width="100"/><Column ss:Width="100"/><Column ss:Width="165"/><Column ss:Width="145"/><Column ss:Width="115"/><Column ss:Width="125"/><Column ss:Width="120"/><Column ss:Width="110"/><Column ss:Width="115"/><Column ss:Width="115"/><Column ss:Width="110"/><Column ss:Width="120"/><Column ss:Width="125"/><Column ss:Width="140"/><Column ss:Width="145"/><Column ss:Width="100"/><Column ss:Width="150"/><Column ss:Width="150"/><Column ss:Width="110"/><Column ss:Width="180"/>
+   <Row ss:Height="28"><Cell ss:MergeAcross="21" ss:StyleID="Title"><Data ss:Type="String">Employee Information Register</Data></Cell></Row>
+   <Row ss:Height="32"><Cell ss:MergeAcross="21" ss:StyleID="Note"><Data ss:Type="String">Enter one employee per row. Use work contact details where possible and store this file securely; it contains personal information. Avoid adding government ID, bank, medical, or other highly sensitive data.</Data></Cell></Row>
+   <Row ss:Height="42">
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Employee ID</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">First Name</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Middle Name</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Last Name</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Preferred Name</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Work Email</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Work Phone</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Department</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Job Title</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Manager</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Employment Type</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Work Location</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Start Date</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Employment Status</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">End Date (if applicable)</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Emergency Contact Name</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Emergency Contact Relationship</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Emergency Contact Phone</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Onboarding Owner</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Onboarding Status</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Last Updated</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Notes</Data></Cell>
+   </Row>
+   <Row ss:Height="22"><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell ss:StyleID="Date"/><Cell/><Cell ss:StyleID="Date"/><Cell/><Cell/><Cell/><Cell/><Cell/><Cell ss:StyleID="Date"/><Cell/></Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel"><FreezePanes/><FrozenNoSplit/><SplitHorizontal>3</SplitHorizontal><TopRowBottomPane>3</TopRowBottomPane><ActivePane>2</ActivePane><ProtectObjects>False</ProtectObjects><ProtectScenarios>False</ProtectScenarios></WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Onboarding Checklist">
+  <Table ss:ExpandedColumnCount="8" ss:ExpandedRowCount="3" x:FullColumns="1" x:FullRows="1">
+   <Column ss:Width="115"/><Column ss:Width="150"/><Column ss:Width="235"/><Column ss:Width="135"/><Column ss:Width="105"/><Column ss:Width="105"/><Column ss:Width="120"/><Column ss:Width="220"/>
+   <Row ss:Height="28"><Cell ss:MergeAcross="7" ss:StyleID="Title"><Data ss:Type="String">Onboarding Checklist</Data></Cell></Row>
+   <Row ss:Height="32"><Cell ss:MergeAcross="7" ss:StyleID="Note"><Data ss:Type="String">Use one row per task and employee. Adapt tasks to your organization's policies and local requirements. Suggested statuses: Not started, In progress, Blocked, Complete, Not applicable.</Data></Cell></Row>
+   <Row ss:Height="34"><Cell ss:StyleID="Header"><Data ss:Type="String">Employee ID</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Employee Name</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Task</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Owner</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Due Date</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Status</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Completed Date</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Notes</Data></Cell></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Prepare workspace and equipment</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Create accounts and grant appropriate system access</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Send first-day schedule and welcome information</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Complete required employment paperwork</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Review policies, handbook, and code of conduct</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Confirm role expectations and goals with manager</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Schedule team introductions and key meetings</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Complete role-specific training</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Schedule 30-day check-in</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+   <Row><Cell/><Cell/><Cell><Data ss:Type="String">Schedule 60/90-day check-in</Data></Cell><Cell/><Cell ss:StyleID="Date"/><Cell><Data ss:Type="String">Not started</Data></Cell><Cell ss:StyleID="Date"/><Cell/></Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel"><FreezePanes/><FrozenNoSplit/><SplitHorizontal>3</SplitHorizontal><TopRowBottomPane>3</TopRowBottomPane><ActivePane>2</ActivePane><ProtectObjects>False</ProtectObjects><ProtectScenarios>False</ProtectScenarios></WorksheetOptions>
+ </Worksheet>
+ <Worksheet ss:Name="Read Me">
+  <Table ss:ExpandedColumnCount="2" ss:ExpandedRowCount="7" x:FullColumns="1" x:FullRows="1"><Column ss:Width="180"/><Column ss:Width="570"/>
+   <Row ss:Height="30"><Cell ss:MergeAcross="1" ss:StyleID="Title"><Data ss:Type="String">How to Use This Template</Data></Cell></Row>
+   <Row ss:Height="24"><Cell ss:StyleID="Header"><Data ss:Type="String">Sheet</Data></Cell><Cell ss:StyleID="Header"><Data ss:Type="String">Purpose</Data></Cell></Row>
+   <Row ss:Height="34"><Cell><Data ss:Type="String">Employees</Data></Cell><Cell><Data ss:Type="String">Maintain one employee record per row. Assign a unique employee ID and keep records current.</Data></Cell></Row>
+   <Row ss:Height="34"><Cell><Data ss:Type="String">Onboarding Checklist</Data></Cell><Cell><Data ss:Type="String">Track onboarding activities by employee, owner, due date, and status. Add or remove tasks to suit your process.</Data></Cell></Row>
+   <Row ss:Height="44"><Cell><Data ss:Type="String">Privacy</Data></Cell><Cell><Data ss:Type="String">This workbook may contain personal data. Limit access, store it securely, and follow your organization's retention and privacy policies. Do not enter passwords, bank details, government identification numbers, or medical information here.</Data></Cell></Row>
+   <Row ss:Height="38"><Cell><Data ss:Type="String">Excel format</Data></Cell><Cell><Data ss:Type="String">This is an Excel-compatible XML workbook with multiple sheets. Open it in Microsoft Excel, then use Save As to save a standard .xlsx copy if desired.</Data></Cell></Row>
+   <Row ss:Height="30"><Cell><Data ss:Type="String">Customization</Data></Cell><Cell><Data ss:Type="String">Review fields and onboarding tasks against applicable local laws and your internal policies before use.</Data></Cell></Row>
+  </Table><WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel"><ProtectObjects>False</ProtectObjects><ProtectScenarios>False</ProtectScenarios></WorksheetOptions>
+ </Worksheet>
+</Workbook>
